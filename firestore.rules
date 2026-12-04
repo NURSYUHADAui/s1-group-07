@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Base: everything is closed. Each member adds their own block below
+    // on their feature branch, with a comment line: Feature · owner <matric>.
+
+  }
+}
