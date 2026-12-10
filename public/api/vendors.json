@@ -170,5 +170,83 @@
         "available": true
       }
     ]
+  },
+  {
+    "id": "2415952-campusdiner",
+    "name": "Campus Diner",
+    "location": "Mahallah Maryam, Block A",
+    "openHours": "7:00 am - 10:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2415952-m1",
+        "name": "Nasi Ayam Gepuk",
+        "description": "Fried chicken with rice and sambal",
+        "price": 7.5,
+        "category": "Rice",
+        "available": true,
+        "popularity": 5
+      },
+      {
+        "id": "2415952-m2",
+        "name": "Nasi Tomato",
+        "description": "Rice with Ayam Masak Merah and Mixed Vegetables ",
+        "price": 7.5,
+        "category": "Rice",
+        "available": true,
+        "popularity": 3
+      },
+      {
+        "id": "2415952-m3",
+        "name": "Spaghetti Bolognese",
+        "description": "Pasta with tomato sauce and parmesan cheese",
+        "price": 6,
+        "category": "Western",
+        "available": false
+      },
+      {
+        "id": "2415952-m4",
+        "name": "Crispy Burger",
+        "description": "Crispy chicken Burger served with French Fries",
+        "price": 6,
+        "category": "Western",
+        "available": true,
+        "popularity": 4
+      },
+      {
+        "id": "2415952-m5",
+        "name": "Donut Bites",
+        "description": "Mini donuts of 3 different flavors",
+        "price": 4,
+        "category": "Dessert",
+        "available": true
+      },
+      {
+        "id": "2415952-m6",
+        "name": "Chocolate Waffle",
+        "description": "Crispy Waffle with Nutella spread",
+        "price": 3,
+        "category": "Dessert",
+        "available": true,
+        "popularity": 4
+      },
+      {
+        "id": "2415952-m7",
+        "name": "Watermelon Juice ",
+        "description": "Freshly squeezed watermelon juice drink",
+        "price": 3,
+        "category": "Drinks",
+        "available": false
+      },
+      {
+        "id": "2415952-m8",
+        "name": "Iced Hazelnut Chocolate",
+        "description": "Chocolate drink with Hazelnut Drizzle",
+        "price": 3,
+        "category": "Drinks",
+        "available": true,
+        "popularity": 5
+      }
+    ]
   }
 ]
