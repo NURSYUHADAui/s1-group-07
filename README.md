@@ -13,7 +13,7 @@ Live URL: https://<project-id>.web.app (from v1.0)
 | 2414722 (Setup lead) | Kafe Mahallah Asiah | <feature>    | feature-<name>     | src/features/<name>/     |
 | 2414210              | Brew & Bites        | feature 2    | feature-allergens  | src/features/allergens/  |
 | 2415952              | Campus Diner        | feature 9    | feature-favourites | src/features/favourites/ |
-| 2415666              | Selera Pantai       | feature 12   | feature-ophours    | src/features/ophours     |
+| 2415666              | Selera Pantai       | feature 12   | feature-ophours    | src/features/ophours/    |
 | <matric>             | <shop>              | <feature>    | feature-<name>     | src/features/<name>/     |
 
 ## Run it
