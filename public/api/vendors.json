@@ -250,62 +250,6 @@
     ]
   },
   {
-    "id": "2415666-dapur-zubair",
-    "name": "Dapur Zubair",
-    "location": "Mahallah Zubair, Cafeteria",
-    "openHours": "10:00 am - 10:00 pm",
-    "isOpen": true,
-    "menu": [
-      {
-        "id": "2415666-zub1",
-        "name": "Nasi Ayam Penyet",
-        "description": "Crispy fried chicken served with rice, fresh vegetables and spicy sambal",
-        "price": 9.0,
-        "category": "Rice",
-        "popular": true,
-        "tags": ["halal", "spicy", "vegetarian"],
-        "available": true
-      },
-      {
-        "id": "2415666-zub2",
-        "name": "Nasi Goreng Cina",
-        "description": "Chinese-style fried rice with egg, vegetables and chicken",
-        "price": 7.0,
-        "category": "Rice",
-        "tags": ["halal", "vegetarian"],
-        "available": true
-      },
-      {
-        "id": "2415666-zub3",
-        "name": "Chicken Buttermilk Rice",
-        "description": "Fried chicken coated in creamy buttermilk sauce served with steamed rice",
-        "price": 10.0,
-        "category": "Rice",
-        "popular": true,
-        "tags": ["halal"],
-        "available": true
-      },
-      {
-        "id": "2415666-zub4",
-        "name": "Telur Mata",
-        "description": "A freshly fried egg with a runny yolk",
-        "price": 2.0,
-        "category": "Add Ons",
-        "tags": ["halal"],
-        "available": true
-      },
-      {
-        "id": "2415666-zub5",
-        "name": "Iced Lemon Tea",
-        "description": "Refreshing iced tea infused with lemon",
-        "price": 2.5,
-        "category": "Drinks",
-        "tags": ["halal"],
-        "available": true
-      }
-    ]
-  },
-  {
     "id": "2415666-selera-pantai",
     "name": "Selera Pantai",
     "location": "Mahallah Bilal, Block C",
