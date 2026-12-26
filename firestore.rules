@@ -4,5 +4,15 @@ service cloud.firestore {
     // Base: everything is closed. Each member adds their own block below
     // on their feature branch, with a comment line: Feature · owner <matric>.
 
+    // ── Feature: Queue estimator · owner 2415666 ──
+    match /vendors/{shopId} {
+      allow read: if true;
+      allow update: if request.auth != null
+        && request.auth.uid == resource.data.ownerUid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['prepMinutes'])
+        && request.resource.data.prepMinutes is int
+        && request.resource.data.prepMinutes > 0
+        && request.resource.data.prepMinutes <= 120;
+    }
   }
 }
