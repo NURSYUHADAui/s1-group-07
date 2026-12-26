@@ -9,10 +9,14 @@ service cloud.firestore {
       allow read: if true;
       allow update: if request.auth != null
         && request.auth.uid == resource.data.ownerUid
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['prepMinutes'])
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['prepMinutes', 'queueLength'])
         && request.resource.data.prepMinutes is int
-        && request.resource.data.prepMinutes > 0
-        && request.resource.data.prepMinutes <= 120;
+        && request.resource.data.prepMinutes >= 1
+        && request.resource.data.prepMinutes <= 120
+        && request.resource.data.queueLength is int
+        && request.resource.data.queueLength >= 0
+        && request.resource.data.queueLength <= 100;
     }
   }
 }
