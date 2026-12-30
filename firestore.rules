@@ -17,6 +17,28 @@ service cloud.firestore {
         && request.resource.data.queueLength is int
         && request.resource.data.queueLength >= 0
         && request.resource.data.queueLength <= 100;
+
+      // Feature: Allergen and halal info · owner 2414210
+match /menu/{itemId} {
+  // Everyone can view allergen and halal information.
+  allow read: if true;
+
+  // Only the shop owner can add or edit the information.
+  allow create, update: if request.auth != null
+    && get(/databases/$(database)/documents/vendors/$(shopId))
+         .data.ownerUid == request.auth.uid
+    && request.resource.data.keys()
+         .hasAll(['allergens', 'halal'])
+    && request.resource.data.keys()
+         .hasOnly(['allergens', 'halal'])
+    && request.resource.data.allergens is list
+    && request.resource.data.halal is bool;
+
+  // Only the shop owner can delete it.
+  allow delete: if request.auth != null
+    && get(/databases/$(database)/documents/vendors/$(shopId))
+         .data.ownerUid == request.auth.uid;
+}
     }
   }
 }
